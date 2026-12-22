@@ -24,6 +24,12 @@
   },
   "predict": { "loading": "Carregando jogos…", "error": "Não foi possível carregar os jogos.", "groups": "Grupos", "bracket": "Mata-mata" },
   "team": { "squad": "Elenco", "loading": "Carregando elenco…", "none": "Nenhum jogador encontrado.", "tbd": "A definir — classifica das fases anteriores.", "viewPlayers": "Ver elenco" },
+  "storage": {
+    "summary": "Cookies e armazenamento · Seus palpites ficam salvos neste dispositivo",
+    "local": "Usamos o armazenamento local para seus palpites, lista de jogadores, time favorito e idioma. Não usamos cookies de publicidade nem de análise.",
+    "account": "Quando você entra, o Supabase salva a sessão neste dispositivo e sincroniza os palpites com sua conta. Ao digitar seu e-mail, o Cloudflare Turnstile pode verificar se o navegador está sendo controlado por um robô.",
+    "controls": "Saia da conta para encerrar a sessão. Limpar os dados do site ou do app remove as informações locais e pode apagar palpites não sincronizados. Os registros online permanecem."
+  },
   "profile": {
     "account": "Conta",
     "localMode": "Modo local — seus palpites são salvos neste dispositivo.",

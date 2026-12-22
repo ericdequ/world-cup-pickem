@@ -24,6 +24,12 @@
   },
   "predict": { "loading": "Loading fixtures…", "error": "Couldn’t load fixtures.", "groups": "Groups", "bracket": "Bracket" },
   "team": { "squad": "Squad", "loading": "Loading squad…", "none": "No players found.", "tbd": "To be decided — qualifies from earlier rounds.", "viewPlayers": "View squad" },
+  "storage": {
+    "summary": "Cookies and storage · Your picks are saved on this device",
+    "local": "We use local storage for your predictions, player list, favorite team and language. We do not use advertising or analytics cookies.",
+    "account": "If you sign in, Supabase stores a session on this device and syncs your picks with your account. Cloudflare Turnstile may check your browser for bots when you enter your email.",
+    "controls": "Sign out to end your session. Clearing site or app data removes local information and can erase unsynced picks. It does not delete online records."
+  },
   "profile": {
     "account": "Account",
     "localMode": "Running in local mode — your picks are saved on this device.",

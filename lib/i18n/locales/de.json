@@ -24,6 +24,12 @@
   },
   "predict": { "loading": "Spiele werden geladen…", "error": "Spiele konnten nicht geladen werden.", "groups": "Gruppen", "bracket": "K.-o.-Runde" },
   "team": { "squad": "Kader", "loading": "Kader wird geladen…", "none": "Keine Spieler gefunden.", "tbd": "Noch offen — qualifiziert sich aus früheren Runden.", "viewPlayers": "Kader ansehen" },
+  "storage": {
+    "summary": "Cookies und Speicher · Deine Tipps werden auf diesem Gerät gespeichert",
+    "local": "Wir speichern deine Tipps, Spielerliste, dein Lieblingsteam und deine Sprache lokal. Wir verwenden keine Werbe- oder Analyse-Cookies.",
+    "account": "Wenn du dich anmeldest, speichert Supabase die Sitzung auf diesem Gerät und synchronisiert deine Tipps mit deinem Konto. Bei Eingabe deiner E-Mail-Adresse kann Cloudflare Turnstile deinen Browser auf automatisierte Zugriffe prüfen.",
+    "controls": "Melde dich ab, um die Sitzung zu beenden. Wenn du Website- oder App-Daten löschst, entfernst du lokale Daten und verlierst eventuell noch nicht synchronisierte Tipps. Online-Daten bleiben erhalten."
+  },
   "profile": {
     "account": "Konto",
     "localMode": "Lokaler Modus — deine Tipps werden auf diesem Gerät gespeichert.",

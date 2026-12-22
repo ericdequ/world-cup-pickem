@@ -24,6 +24,12 @@
   },
   "predict": { "loading": "Chargement des matchs…", "error": "Impossible de charger les matchs.", "groups": "Groupes", "bracket": "Tableau" },
   "team": { "squad": "Effectif", "loading": "Chargement de l’effectif…", "none": "Aucun joueur trouvé.", "tbd": "À déterminer — qualifié des tours précédents.", "viewPlayers": "Voir l’effectif" },
+  "storage": {
+    "summary": "Cookies et stockage · Vos pronostics sont enregistrés sur cet appareil",
+    "local": "Le stockage local conserve vos pronostics, votre liste de joueurs, votre équipe favorite et votre langue. Nous n’utilisons pas de cookies publicitaires ni de mesure d’audience.",
+    "account": "Si vous vous connectez, Supabase conserve la session sur cet appareil et synchronise vos pronostics avec votre compte. À la saisie de votre adresse e-mail, Cloudflare Turnstile peut vérifier si votre navigateur est automatisé.",
+    "controls": "Déconnectez-vous pour terminer la session. Effacer les données du site ou de l’application supprime les informations locales, y compris les pronostics non synchronisés, mais pas les données en ligne."
+  },
   "profile": {
     "account": "Compte",
     "localMode": "Mode local — vos pronostics sont enregistrés sur cet appareil.",
