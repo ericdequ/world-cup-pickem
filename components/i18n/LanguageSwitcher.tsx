@@ -10,7 +10,11 @@ export function LanguageSwitcher() {
   const active = i18n.language;
 
   const choose = (code: string) => {
-    localStorage.setItem(STORAGE_KEY, code);
+    try {
+      localStorage.setItem(STORAGE_KEY, code);
+    } catch {
+      // The language can still change for this visit.
+    }
     i18n.changeLanguage(code);
   };
 

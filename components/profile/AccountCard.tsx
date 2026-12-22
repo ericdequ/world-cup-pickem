@@ -12,6 +12,7 @@ export function AccountCard() {
   const { t } = useTranslation();
   const { user, configured, signInWithEmail, signOut } = useAuth();
   const [email, setEmail] = useState("");
+  const [startedSignIn, setStartedSignIn] = useState(false);
   const [captcha, setCaptcha] = useState<string | null>(null);
   const [sent, setSent] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -56,10 +57,13 @@ export function AccountCard() {
             inputMode="email"
             autoComplete="email"
             value={email}
-            onChange={(e) => setEmail(e.target.value)}
+            onChange={(e) => {
+              setEmail(e.target.value);
+              setStartedSignIn(true);
+            }}
             placeholder={t("profile.email")}
           />
-          <Turnstile onVerify={setCaptcha} />
+          {startedSignIn && <Turnstile onVerify={setCaptcha} />}
           <Button onClick={submit} disabled={!canSubmit}>
             {t("profile.sendLink")}
           </Button>

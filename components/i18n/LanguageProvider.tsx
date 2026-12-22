@@ -19,7 +19,12 @@ function applyDir(code: string) {
  */
 export function LanguageProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
-    const stored = localStorage.getItem(STORAGE_KEY);
+    let stored: string | null = null;
+    try {
+      stored = localStorage.getItem(STORAGE_KEY);
+    } catch {
+      // Use the browser language when site storage is blocked.
+    }
     const browser = navigator.language?.split("-")[0];
     const next = [stored, browser].find((c) => c && supported.has(c));
     if (next && next !== i18n.language) i18n.changeLanguage(next);
